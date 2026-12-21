@@ -1,97 +1,40 @@
-name: "🐛 Bug report"
-description: "Please provide as much detail as possible. Issues may be closed if they do not follow the template."
-title: "[🐛] Bug Report Title - CHANGE ME "
-labels: ["bug"]
+name: 🐛 Bug Report
+description: Report an issue that should be fixed
+labels: [triage]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for submitting a bug report. It helps make aio-usb-drive better.
+
+        If you need help or support using aio-usb-drive, and are not reporting a bug, please ask questions in [GitHub Discussions](https://github.com/fathulfahmy/aio-usb-drive/discussions).
+
+        Please try to include as much information as possible.
+  - type: input
+    attributes:
+      label: What version of aio-usb-drive are you using?
+      placeholder: 0.0.0
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: What runtime/platform is your app running on? (with version if possible)
+      placeholder: Cloudflare Workers, Deno, Bun, etc.
+    validations:
+      required: true
   - type: textarea
-    id: issue
     attributes:
-      label: Issue
-      description: Describe the issue in detail and explain the problem clearly.
-      placeholder: Describe your issue here
+      label: What steps can reproduce the bug?
+      description: Explain the bug and provide a code snippet that can reproduce it.
     validations:
       required: true
-
   - type: textarea
-    id: steps_to_reproduce
     attributes:
-      label: Steps to Reproduce
-      description: List the steps to reproduce the issue.
-      placeholder: |
-        1. Go to '...'
-        2. Click on '....'
-        3. Scroll down to '....'
-        4. See error
-    validations:
-      required: true
-
+      label: What is the expected behavior?
   - type: textarea
-    id: expected_behavior
     attributes:
-      label: Expected Behavior
-      description: Describe the outcome you expected instead of the observed issue.
-      placeholder: Describe the expected behavior here
-    validations:
-      required: true
-
-  - type: dropdown
-    id: platform
-    attributes:
-      label: Platform
-      description: Select the platform where the issue occurred.
-      multiple: true
-      options:
-        - Desktop
-        - Tablet
-        - Mobile
-        - Others (Specify in Additional Context)
-    validations:
-      required: true
-
-  - type: dropdown
-    id: operating_system
-    attributes:
-      label: Operating System
-      description: Select the operating system used when the issue occurred.
-      multiple: true
-      options:
-        - Windows
-        - MacOS
-        - Linux
-        - iOS
-        - Android
-        - Others (Specify in Additional Context)
-    validations:
-      required: true
-
-  - type: dropdown
-    id: browser
-    attributes:
-      label: Browser
-      description: Select the browser used when the issue occurred.
-      multiple: true
-      options:
-        - Chrome
-        - Brave
-        - Firefox
-        - Safari
-        - Microsoft Edge
-        - Others (Specify in Additional Context)
-    validations:
-      required: true
-
+      label: What do you see instead?
   - type: textarea
-    id: additional_context
     attributes:
-      label: Additional Context
-      description: Provide any relevant context or background for this issue.
-    validations:
-      required: false
-
-  - type: textarea
-    id: screenshots
-    attributes:
-      label: Screenshots
-      description: Upload screenshots or paste error messages that support your report.
-    validations:
-      required: false
+      label: Additional information
+      description: Is there anything else you think we should know?
